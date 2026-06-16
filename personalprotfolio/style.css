@@ -1,0 +1,170 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Body */
+body{
+    min-height:100vh;
+    background-image:url(img/bg.jpeg) ;
+    color:white;
+    background-size: cover;
+}
+
+/* Navbar */
+.navbar{
+    background:rgba(0,0,0,0.8)!important;
+}
+
+.navbar-brand{
+    font-weight:bold;
+    font-size:24px;
+}
+
+.nav-link{
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.nav-link:hover{
+    color:#ffd700 !important;
+}
+
+/* Home Page */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.profile-img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:bold;
+}
+
+.hero h3{
+    margin-top:10px;
+    font-size:2rem;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+/* About Page */
+.about-page{
+    min-height:100vh;
+    padding:80px 0;
+}
+
+.info-box{
+    background:rgba(255,255,255,0.15);
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:20px;
+    backdrop-filter:blur(8px);
+}
+
+.info-box h3{
+    margin-bottom:15px;
+    font-weight: bold;
+}
+
+.badge{
+    font-size:15px;
+    padding:10px 15px;
+}
+
+
+   
+/* Projects Page */
+.project-page{
+    min-height:100vh;
+    padding:80px 0;
+}
+
+.project-page h1{
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+.project-card{
+    background:rgba(255,255,255,0.15);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
+}
+
+.project-card h2{
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.project-card h4{
+    margin-top:20px;
+    margin-bottom:15px;
+    font-weight:600;
+}
+
+.project-card p{
+    line-height:1.8;
+}
+
+.project-card ul{
+    list-style-type:square;
+    padding-left:25px;
+}
+
+.project-card li{
+    margin-bottom:10px;
+    line-height:1.6;
+}
+
+.xray-img{
+    width:400%;
+    max-width:400px;
+    border-radius:15px;
+    border:3px solid rgba(255,255,255,0.4);
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.xray-img:hover{
+    transform:scale(1.08);
+}
+
+/* Hire Page */
+.hire-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px 20px;
+}
+
+.hire-box{
+    width:100%;
+    max-width:600px;
+}
+.page-title{
+    text-align:center;
+    width:100%;
+    font-weight: bold;
+    text-transform: uppercase;
+}
